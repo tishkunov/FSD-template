@@ -1,0 +1,21 @@
+.button {
+  border: none;
+  border-radius: 20px;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #3b82f6 0%, #6366f1 100%);
+  color: #fff;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px 0 rgba(44, 62, 80, 0.07);
+  cursor: pointer;
+}
+.button:disabled, .disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.small { font-size: 14px; padding: 8px 16px; }
+.medium { font-size: 16px; padding: 10px 24px; }
+.large { font-size: 18px; padding: 14px 32px; }
+.primary { background: linear-gradient(90deg, #3b82f6 0%, #6366f1 100%); }
+.secondary { background: #f3f4f6; color: #222; }

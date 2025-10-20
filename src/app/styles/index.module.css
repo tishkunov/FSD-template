@@ -1,0 +1,123 @@
+/* App styles module */
+:root {
+  --main-color: #343c6a;
+  --background-color: #fafafa;
+  --color-primary: #343c6a;
+  --color-secondary: #718ebf;
+  --color-background: #fafafa;
+  --color-surface: #ffffff;
+  --color-text: #343c6a;
+  --color-text-secondary: #718ebf;
+  --color-border: #e5e7eb;
+  --color-shadow: rgba(44, 62, 80, 0.07);
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  /* Legacy variables for backward compatibility */
+  --main-color: var(--color-primary);
+  --background-color: var(--color-background);
+}
+
+.dark {
+  --color-primary: #6366f1;
+  --color-secondary: #8b5cf6;
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-text: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-border: #334155;
+  --color-shadow: rgba(0, 0, 0, 0.3);
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  /* Legacy variables for backward compatibility */
+  --main-color: var(--color-primary);
+  --background-color: var(--color-background);
+}
+
+* {
+  box-sizing: border-box;
+}
+ul,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  padding: 0;
+  margin: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.mainPage {
+  display: flex;
+  flex-direction: column;
+  max-width: 1024px;
+  margin: 0 auto;
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+  padding: 32px 0;
+}
+
+.mainContent {
+  display: flex;
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+.pageContent {
+  width: 100%;
+}
+
+.leftCol {
+  display: flex;
+  gap: 32px;
+}
+
+.rightCol {
+  display: flex;
+  gap: 32px;
+}
+
+.section {
+  font-family: "Inter", sans-serif;
+  background: var(--color-surface);
+  border-radius: 18px;
+  box-shadow: 0 2px 12px 0 var(--color-shadow);
+  padding: 24px 28px;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sectionCards {
+  font-family: "Inter", sans-serif;
+  padding-left: 12px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 18px;
+  color: var(--color-primary);
+  transition: color 0.3s ease;
+}
+
+.icon {
+  width: 20px;
+}
+
+.appLayout {
+}

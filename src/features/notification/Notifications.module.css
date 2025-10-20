@@ -1,0 +1,14 @@
+.notifyBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  width: 40px;
+  border: none;
+  background-color: #f5f7fa;
+  transition: background 0.3s ease;
+}
+.notifyBtn:hover {
+  cursor: pointer;
+  background-color: #ddeafe;
+}
