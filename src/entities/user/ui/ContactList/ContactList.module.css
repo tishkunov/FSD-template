@@ -1,0 +1,20 @@
+.contactList {
+  display: flex;
+  gap: 8px;
+}
+
+.contactAvatar {
+  border: 1px solid #ccc;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 8px;
+  transition: border 0.2s ease;
+}
+
+.contactAvatar:hover {
+  border-color: #888;
+}
+
+.selected {
+  border: 2px solid blue;
+}

@@ -1,0 +1,42 @@
+.navLink {
+  position: relative;
+  max-width: 230px;
+  width: 100%;
+  padding: 18px 22px;
+  display: flex;
+  gap: 8px;
+  text-decoration: none;
+  color: #b1b1b1;
+  transition: color 0.3s ease;
+}
+
+.sidebar .navLink::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 6px;
+  background: #2d60ff;
+  transform: scaleY(0);
+  transform-origin: center;
+  transition: transform 0.3s;
+}
+
+.navLink:hover,
+.active {
+  color: #2d60ff;
+}
+
+.navLink:hover::before,
+.active::before {
+  transform: scaleY(1);
+}
+
+.navLink.active {
+  color: #2d60ff;
+}
+
+.navLink.active::before {
+  transform: scaleY(1);
+}

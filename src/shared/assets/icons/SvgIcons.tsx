@@ -1,6 +1,5 @@
 import type { FC } from "react";
 import logo from "../../assets/icons/logo.png";
-import React from "react";
 
 interface IconProps {
   className?: string;

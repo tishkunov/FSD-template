@@ -1,0 +1,12 @@
+.sidebar {
+  max-width: 230px;
+  width: 100%;
+  background-color: var(--color-surface);
+}
+
+.sidebar ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  font-family: Inter, sans-serif;
+}

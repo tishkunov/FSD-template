@@ -1,0 +1,61 @@
+p {
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  font-family: "Inter", sans-serif;
+  max-width: 231px;
+  width: 100%;
+  padding: 18px 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 16px;
+}
+.cardsPanel {
+  display: block;
+  border-radius: 20px;
+}
+.balance {
+  font-size: 16px;
+}
+
+.errorMessage {
+  color: red;
+}
+
+.nameDateSection {
+  margin-top: 36px;
+  font-size: 13px;
+}
+
+.moneyChipSection,
+.nameDateSection,
+.cardNumberSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chipCard {
+  width: 29px;
+  height: 29px;
+}
+
+.mastercardImg {
+  width: 27px;
+  height: 18px;
+}
+
+.cardNumberSection {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.15) 0%,
+    rgba(255, 255, 255, 0.15) 100%
+  );
+  font-size: 15px;
+  height: 51px;
+  padding-inline: 18px;
+}
